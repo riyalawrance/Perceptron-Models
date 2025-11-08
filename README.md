@@ -53,9 +53,9 @@ Where:
 - **OR Gate**: Sum of inputs must exceed 0.5 → requires at least 1 input of 1
 
 ## Usage
-Simply run the Python script:
+Simply run the jupyter notebook file:
 ```bash
-python perceptron_logic_gates.py
+single_layer.ipynb
 ```
 
 ## Expected Output
@@ -88,11 +88,6 @@ inputs:[1 1 1]	Output:1
 2. **Activation Function**: Binary step function for classification
 3. **Bias Term**: Shifts decision boundary to model different logic gates
 4. **Linear Separability**: Shows how perceptrons can solve linearly separable problems
-
-## Limitations
-- Cannot solve XOR gate (not linearly separable)
-- No learning/training algorithm implemented
-- Fixed weights and biases
 
 ## Extensions
 This code can be extended to:
